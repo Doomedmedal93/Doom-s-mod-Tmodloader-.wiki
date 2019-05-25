@@ -1,0 +1,1 @@
+![God sword](file:///C:/Users/Jye%20I5/Documents/My%20Games/Terraria/ModLoader/Mod%20Sources/doomsmod/Items/Thesword.png)
