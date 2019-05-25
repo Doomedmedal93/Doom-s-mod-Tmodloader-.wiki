@@ -1,1 +1,0 @@
-![God sword](C:\Users\Jye I5\Documents\My Games\Terraria\ModLoader\Mod Sources\doomsmod\Items\Thesword)
